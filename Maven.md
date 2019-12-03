@@ -227,3 +227,31 @@ Your output should look something like -
 
 ## Maven Lifecycle 
 
+Maven lifecycle is the core feature of Maven which provides a standard to build and distribute your projects. To generate the output of your build, i.e. your jar/war/ear files maven goes through a series of granular steps. These steps are also referred to as goals. 
+
+
+![maven-goals](https://user-images.githubusercontent.com/44743158/70038043-9f224380-15dd-11ea-8286-4c989d70ec01.png)
+
+Maven goals are granular and typically perform one task. Multiple goals need to be executed in an orderly fashion to perform complex operations such as generating artifacts or documentation.
+
+
+
+The **Build Lifecycle** of maven has 3 major lifecycles- 
+
+* **Default** - This lifecycle handles the compiling, packaging, and deployment of a Maven project. The various phases that constitutes the default lifecycle are - 
+
+**validate**: Runs checks to ensure that the project is correct and that all dependencies are downloaded and available.
+
+**compile**: Compiles the source code.
+
+**test**: Runs unit tests using frameworks. This step doesn’t require that the application be packaged.
+
+**package**: Assembles compiled code into a distributable format, such as JAR or WAR.
+
+**install**: Installs the packaged archive into a local repository. The archive is now available for use by any project running on that machine.
+
+**deploy**: Pushes the built archive into a remote repository for use by other teams and team members.
+
+* **clean** - This lifecycle handles the deletion of temporary files and generated artifacts from the target directory.
+
+* **site** - This lifecycle handles the generation of documentation and site generation.
